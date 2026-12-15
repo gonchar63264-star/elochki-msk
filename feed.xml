@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<yml_catalog date="2026-12-15 15:48">
+  <shop>
+    <name>Ёлочный двор</name>
+    <company>Ёлочный двор</company>
+    <url>https://elochki-msk.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Русская ель</category>
+      <category id="2">Русская сосна</category>
+      <category id="3">Датская пихта</category>
+      <category id="4">Густая ель</category>
+      <category id="5">Сопутствующие товары</category>
+    </categories>
+    <offers>
+      <offer id="el-s" available="true">
+        <name>Русская ель S (1–1,5 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>3490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-spruce/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/5.webp</picture>
+        <description>Компактная классика для небольших комнат и уютных праздничных уголков.</description>
+        <param name="Размер">1–1,5 м</param>
+      </offer>
+      <offer id="el-m" available="true">
+        <name>Русская ель M (1,5–2 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>3990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-spruce/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/5.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/1.webp</picture>
+        <description>Универсальный размер: нарядно смотрится и не занимает слишком много места.</description>
+        <param name="Размер">1,5–2 м</param>
+      </offer>
+      <offer id="el-l" available="true">
+        <name>Русская ель L (2–2,5 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>4490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-spruce/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/5.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/2.webp</picture>
+        <description>Выразительная лесная красавица — станет главным украшением гостиной.</description>
+        <param name="Размер">2–2,5 м</param>
+      </offer>
+      <offer id="el-xl" available="true">
+        <name>Русская ель XL (2,5–3 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>4990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-spruce/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/5.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-spruce/3.webp</picture>
+        <description>Впечатляющая высота для просторного дома и по-настоящему большого праздника.</description>
+        <param name="Размер">2,5–3 м</param>
+      </offer>
+      <offer id="sosna-s" available="true">
+        <name>Русская сосна S (1–1,5 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>3490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-pine/5.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/4.webp</picture>
+        <description>Небольшая сосна с узнаваемым лесным настроением — отлично для компактного пространства.</description>
+        <param name="Размер">1–1,5 м</param>
+      </offer>
+      <offer id="sosna-m" available="true">
+        <name>Русская сосна M (1,5–2 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>3990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-pine/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/5.webp</picture>
+        <description>Классический размер, чтобы добавить дому живой хвойный акцент.</description>
+        <param name="Размер">1,5–2 м</param>
+      </offer>
+      <offer id="sosna-l" available="true">
+        <name>Русская сосна L (2–2,5 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>4490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-pine/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/5.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/1.webp</picture>
+        <description>Высокая пушистая красавица для праздничного центра комнаты.</description>
+        <param name="Размер">2–2,5 м</param>
+      </offer>
+      <offer id="sosna-xl" available="true">
+        <name>Русская сосна XL (2,5–3 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>4990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://elochki-msk.ru/images/russian-pine/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/5.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/russian-pine/2.webp</picture>
+        <description>Максимум праздничного настроения и хвойного характера для просторного интерьера.</description>
+        <param name="Размер">2,5–3 м</param>
+      </offer>
+      <offer id="pihta-s" available="true">
+        <name>Датская пихта S (1–1,25 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>9990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <description>Изящная компактная пихта с аккуратным силуэтом — хороша для небольших комнат.</description>
+        <param name="Размер">1–1,25 м</param>
+      </offer>
+      <offer id="pihta-m" available="true">
+        <name>Датская пихта M (1,25–1,5 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>11990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <description>Элегантный размер и благородный вид для уютного новогоднего декора.</description>
+        <param name="Размер">1,25–1,5 м</param>
+      </offer>
+      <offer id="pihta-l" available="true">
+        <name>Датская пихта L (1,5–1,75 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>13990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <description>Стильная пихта, которая гармонично впишется в гостиную или студию.</description>
+        <param name="Размер">1,5–1,75 м</param>
+      </offer>
+      <offer id="pihta-xl" available="true">
+        <name>Датская пихта XL (1,75–2 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>15990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <description>Классический выбор для дома: выразительная, нарядная и заметная.</description>
+        <param name="Размер">1,75–2 м</param>
+      </offer>
+      <offer id="pihta-xxl" available="true">
+        <name>Датская пихта XXL (2–2,25 м · Премиум)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>22990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <description>Премиальный размер для эффектного праздничного оформления пространства.</description>
+        <param name="Размер">2–2,25 м</param>
+      </offer>
+      <offer id="pihta-3xl" available="true">
+        <name>Датская пихта 3XL (2,25–2,5 м · Премиум)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>27990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <description>Высокая пихта с эффектным силуэтом — для большой комнаты и большой компании.</description>
+        <param name="Размер">2,25–2,5 м</param>
+      </offer>
+      <offer id="pihta-4xl" available="true">
+        <name>Датская пихта 4XL (2,5–2,75 м · Премиум)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>32990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <description>Впечатляющий премиум-формат, который создаёт праздничный центр дома.</description>
+        <param name="Размер">2,5–2,75 м</param>
+      </offer>
+      <offer id="pihta-5xl" available="true">
+        <name>Датская пихта 5XL (2,75–3 м · Премиум)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>42990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://elochki-msk.ru/images/danish-fir/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/danish-fir/3.webp</picture>
+        <description>Самый масштабный формат для особенного праздника и просторного интерьера.</description>
+        <param name="Размер">2,75–3 м</param>
+      </offer>
+      <offer id="gustaya-xl" available="true">
+        <name>Густая ель XL (2–2,5 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>6500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://elochki-msk.ru/images/thick-spruce/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/thick-spruce/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/thick-spruce/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/thick-spruce/3.webp</picture>
+        <description>Пышный силуэт и много места для любимых игрушек и гирлянд.</description>
+        <param name="Размер">2–2,5 м</param>
+      </offer>
+      <offer id="gustaya-xxl" available="true">
+        <name>Густая ель XXL (2,5–3 м)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>7500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://elochki-msk.ru/images/thick-spruce/4.webp</picture>
+        <picture>https://elochki-msk.ru/images/thick-spruce/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/thick-spruce/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/thick-spruce/1.webp</picture>
+        <description>Объёмная высокая ель — роскошная основа для семейного праздничного декора.</description>
+        <param name="Размер">2,5–3 м</param>
+      </offer>
+      <offer id="podstavka" available="true">
+        <name>Подставка (Пластиковая)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>890</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://elochki-msk.ru/images/accessories/stand.webp</picture>
+        <description>Пластиковая подставка поможет удобно установить ёлку и разместить её дома.</description>
+      </offer>
+      <offer id="sredstvo-hvoi" available="true">
+        <name>Средство для хвои (Уход и свежесть)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>690</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <description>Дополнение для ухода за хвойным деревом в праздничные дни.</description>
+      </offer>
+      <offer id="girlyanda" available="true">
+        <name>Гирлянда (5 м · 1 шт.)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>390</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <description>Светодиодная гирлянда длиной 5 метров (1 шт.) — добавит тёплого света и праздничного уюта вашей ёлке.</description>
+      </offer>
+      <offer id="nobilis-2-5" available="true">
+        <name>Нобилис пихта 2,5 кг (3–6 веток)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>2490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://elochki-msk.ru/images/nobilis/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/nobilis/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/nobilis/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/nobilis/4.webp</picture>
+        <description>Хвойные ветви для венков, композиций и праздничного декора дома.</description>
+      </offer>
+      <offer id="nobilis-5" available="true">
+        <name>Нобилис пихта 5 кг (6–10 веток)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>2990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://elochki-msk.ru/images/nobilis/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/nobilis/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/nobilis/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/nobilis/4.webp</picture>
+        <description>Запас ветвей для масштабного декора, сервировки и творческих композиций.</description>
+      </offer>
+      <offer id="lapnik" available="true">
+        <name>Лапник пихты (Свежие ветви)</name>
+        <url>https://elochki-msk.ru/</url>
+        <price>490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://elochki-msk.ru/images/lapnik/3.webp</picture>
+        <picture>https://elochki-msk.ru/images/lapnik/1.webp</picture>
+        <picture>https://elochki-msk.ru/images/lapnik/2.webp</picture>
+        <picture>https://elochki-msk.ru/images/lapnik/4.webp</picture>
+        <description>Натуральное хвойное дополнение для украшения дома и праздничных композиций.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
